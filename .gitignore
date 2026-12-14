@@ -1,0 +1,4 @@
+raw/
+.DS_Store
+tools/icon/icon.svg.png
+__pycache__/

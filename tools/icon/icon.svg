@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#1f5f5b"/>
+  <rect x="190" y="250" width="560" height="560" rx="70" fill="#f6f3ee" opacity="0.18" transform="rotate(-8 470 530)"/>
+  <rect x="262" y="214" width="560" height="560" rx="70" fill="#f6f3ee"/>
+  <text x="542" y="560" font-family="-apple-system, Helvetica Neue, Arial" font-weight="800" font-size="300" fill="#1f5f5b" text-anchor="middle" letter-spacing="-12">B2</text>
+  <text x="542" y="680" font-family="-apple-system, Helvetica Neue, Arial" font-weight="700" font-size="92" fill="#c9733a" text-anchor="middle" letter-spacing="14">ENGLISH</text>
+</svg>
